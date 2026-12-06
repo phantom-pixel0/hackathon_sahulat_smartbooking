@@ -1,4 +1,9 @@
 # Sahulat Smart Service Booking
+## Live Application
+
+Try Sahulat here:
+
+https://hackathonsahulatsmartbooking-pprvmtfuktzwpqep6uclbi.streamlit.app/
 
 ## What it does
 - Loads the supplied `services.csv` and `providers.csv`.
